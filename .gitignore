@@ -233,3 +233,7 @@ Thumbs.db
 
 # Session files
 session-*.md
+
+# Internal docs (not for public)
+docs/SESSION_HANDOFF.md
+docs/DEPLOYMENT.md
